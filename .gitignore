@@ -1,0 +1,16 @@
+# 运行时产物
+logs/
+*.log
+*.wfw
+blocked-executables-*.csv
+disabled-allow-rules.json
+app-paths.json
+import-log.txt
+
+# 导出/迁移产物
+CursorSchemes-Export/
+*.moved-*
+
+# 系统杂项
+Thumbs.db
+desktop.ini
